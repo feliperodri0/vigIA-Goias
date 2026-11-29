@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-11-28T12:03-03:00",
-  "idade_h": 1.0,
+  "gerado_em": "2026-11-29T12:04-03:00",
+  "idade_h": 1.03,
   "n_dias": 5,
   "n_municipios_distintos": 244,
   "cobertura_pct": 100.0,
   "n_celulas_total": 14880,
-  "prob_media": 0.3299,
-  "prob_min": 0.0092,
+  "prob_media": 0.3003,
+  "prob_min": 0.009,
   "prob_max": 0.9559,
-  "prob_variancia": 0.062161,
+  "prob_variancia": 0.055749,
   "pct_baixo": 69.7,
   "pct_medio": 20.1,
   "pct_alto": 10.2,
@@ -18,44 +18,44 @@
   "tudo_zero": false,
   "top_n": [
     [
-      "SÃO DOMINGOS",
-      0.9314
-    ],
-    [
       "FORMOSA",
-      0.9286
+      0.9559
     ],
     [
       "FLORES DE GOIÁS",
-      0.9272
-    ],
-    [
-      "MONTE ALEGRE DE GOIÁS",
-      0.9191
-    ],
-    [
-      "NIQUELÂNDIA",
-      0.919
-    ],
-    [
-      "CAVALCANTE",
-      0.906
-    ],
-    [
-      "NOVA ROMA",
-      0.8853
-    ],
-    [
-      "ALVORADA DO NORTE",
-      0.8845
-    ],
-    [
-      "MINAÇU",
-      0.843
+      0.9555
     ],
     [
       "SÃO JOÃO D'ALIANÇA",
-      0.837
+      0.9502
+    ],
+    [
+      "PLANALTINA",
+      0.9241
+    ],
+    [
+      "NIQUELÂNDIA",
+      0.9228
+    ],
+    [
+      "ALVORADA DO NORTE",
+      0.9109
+    ],
+    [
+      "NOVA ROMA",
+      0.9073
+    ],
+    [
+      "CAIAPÔNIA",
+      0.8752
+    ],
+    [
+      "CRISTALINA",
+      0.8745
+    ],
+    [
+      "VILA BOA",
+      0.873
     ]
   ],
   "status_geral": "OK",
@@ -93,7 +93,7 @@
     {
       "nome": "Saída do modelo",
       "status": "OK",
-      "detalhe": "média=0.3299 var=0.062161"
+      "detalhe": "média=0.3003 var=0.055749"
     },
     {
       "nome": "Distribuição de risco",
