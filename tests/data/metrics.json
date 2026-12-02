@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-11-30T15:23-03:00",
-  "idade_h": 1.67,
+  "gerado_em": "2026-12-01T22:15-03:00",
+  "idade_h": 2.92,
   "n_dias": 5,
   "n_municipios_distintos": 244,
   "cobertura_pct": 100.0,
   "n_celulas_total": 14880,
-  "prob_media": 0.2656,
-  "prob_min": 0.0091,
-  "prob_max": 0.9193,
-  "prob_variancia": 0.05089,
+  "prob_media": 0.215,
+  "prob_min": 0.009,
+  "prob_max": 0.9186,
+  "prob_variancia": 0.03839,
   "pct_baixo": 69.7,
   "pct_medio": 20.1,
   "pct_alto": 10.2,
@@ -22,32 +22,8 @@
       0.9186
     ],
     [
-      "MINEIROS",
-      0.9079
-    ],
-    [
       "FORMOSA",
       0.8908
-    ],
-    [
-      "CAIAPÔNIA",
-      0.8733
-    ],
-    [
-      "NIQUELÂNDIA",
-      0.8561
-    ],
-    [
-      "ALVORADA DO NORTE",
-      0.8544
-    ],
-    [
-      "PORANGATU",
-      0.8376
-    ],
-    [
-      "NOVA CRIXÁS",
-      0.8342
     ],
     [
       "SÃO DOMINGOS",
@@ -55,7 +31,31 @@
     ],
     [
       "CRISTALINA",
-      0.8198
+      0.8197
+    ],
+    [
+      "NIQUELÂNDIA",
+      0.8037
+    ],
+    [
+      "MONTE ALEGRE DE GOIÁS",
+      0.7996
+    ],
+    [
+      "PORANGATU",
+      0.7907
+    ],
+    [
+      "NOVA CRIXÁS",
+      0.7866
+    ],
+    [
+      "SÍTIO D'ABADIA",
+      0.7832
+    ],
+    [
+      "SÃO MIGUEL DO ARAGUAIA",
+      0.7771
     ]
   ],
   "status_geral": "OK",
@@ -63,7 +63,7 @@
     {
       "nome": "Frescor do boletim",
       "status": "OK",
-      "detalhe": "1.7h"
+      "detalhe": "2.9h"
     },
     {
       "nome": "Janela de previsão",
@@ -93,7 +93,7 @@
     {
       "nome": "Saída do modelo",
       "status": "OK",
-      "detalhe": "média=0.2656 var=0.05089"
+      "detalhe": "média=0.215 var=0.03839"
     },
     {
       "nome": "Distribuição de risco",
