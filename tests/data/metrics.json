@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-12-04T11:19-03:00",
-  "idade_h": 1.44,
+  "gerado_em": "2026-12-05T12:13-03:00",
+  "idade_h": 1.0,
   "n_dias": 5,
   "n_municipios_distintos": 244,
   "cobertura_pct": 100.0,
   "n_celulas_total": 14880,
-  "prob_media": 0.2038,
+  "prob_media": 0.2156,
   "prob_min": 0.0091,
-  "prob_max": 0.8871,
-  "prob_variancia": 0.034439,
+  "prob_max": 0.8878,
+  "prob_variancia": 0.036762,
   "pct_baixo": 69.7,
   "pct_medio": 20.1,
   "pct_alto": 10.2,
@@ -18,44 +18,44 @@
   "tudo_zero": false,
   "top_n": [
     [
-      "MONTE ALEGRE DE GOIÁS",
-      0.7937
-    ],
-    [
-      "SÃO DOMINGOS",
-      0.7707
-    ],
-    [
-      "NOVA CRIXÁS",
-      0.7373
-    ],
-    [
-      "POSSE",
-      0.7303
+      "NIQUELÂNDIA",
+      0.8107
     ],
     [
       "CAVALCANTE",
-      0.6909
+      0.7951
+    ],
+    [
+      "FORMOSA",
+      0.775
+    ],
+    [
+      "FLORES DE GOIÁS",
+      0.7722
+    ],
+    [
+      "SÃO DOMINGOS",
+      0.7685
+    ],
+    [
+      "BARRO ALTO",
+      0.7429
+    ],
+    [
+      "SÃO JOÃO D'ALIANÇA",
+      0.7358
+    ],
+    [
+      "MONTE ALEGRE DE GOIÁS",
+      0.7331
     ],
     [
       "ALVORADA DO NORTE",
-      0.636
+      0.6612
     ],
     [
-      "SÃO MIGUEL DO ARAGUAIA",
-      0.6333
-    ],
-    [
-      "SÍTIO D'ABADIA",
-      0.581
-    ],
-    [
-      "CAIAPÔNIA",
-      0.5405
-    ],
-    [
-      "PLANALTINA",
-      0.5364
+      "POSSE",
+      0.6552
     ]
   ],
   "status_geral": "OK",
@@ -63,7 +63,7 @@
     {
       "nome": "Frescor do boletim",
       "status": "OK",
-      "detalhe": "1.4h"
+      "detalhe": "1.0h"
     },
     {
       "nome": "Janela de previsão",
@@ -93,7 +93,7 @@
     {
       "nome": "Saída do modelo",
       "status": "OK",
-      "detalhe": "média=0.2038 var=0.034439"
+      "detalhe": "média=0.2156 var=0.036762"
     },
     {
       "nome": "Distribuição de risco",
