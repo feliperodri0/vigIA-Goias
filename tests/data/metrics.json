@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-12-05T12:13-03:00",
-  "idade_h": 1.0,
+  "gerado_em": "2026-12-06T12:15-03:00",
+  "idade_h": 0.99,
   "n_dias": 5,
   "n_municipios_distintos": 244,
   "cobertura_pct": 100.0,
   "n_celulas_total": 14880,
-  "prob_media": 0.2156,
-  "prob_min": 0.0091,
-  "prob_max": 0.8878,
-  "prob_variancia": 0.036762,
+  "prob_media": 0.2391,
+  "prob_min": 0.009,
+  "prob_max": 0.893,
+  "prob_variancia": 0.044129,
   "pct_baixo": 69.7,
   "pct_medio": 20.1,
   "pct_alto": 10.2,
@@ -19,43 +19,43 @@
   "top_n": [
     [
       "NIQUELÂNDIA",
-      0.8107
-    ],
-    [
-      "CAVALCANTE",
-      0.7951
-    ],
-    [
-      "FORMOSA",
-      0.775
-    ],
-    [
-      "FLORES DE GOIÁS",
-      0.7722
+      0.8298
     ],
     [
       "SÃO DOMINGOS",
-      0.7685
-    ],
-    [
-      "BARRO ALTO",
-      0.7429
-    ],
-    [
-      "SÃO JOÃO D'ALIANÇA",
-      0.7358
-    ],
-    [
-      "MONTE ALEGRE DE GOIÁS",
-      0.7331
-    ],
-    [
-      "ALVORADA DO NORTE",
-      0.6612
+      0.8255
     ],
     [
       "POSSE",
-      0.6552
+      0.8039
+    ],
+    [
+      "PORANGATU",
+      0.7804
+    ],
+    [
+      "FLORES DE GOIÁS",
+      0.7787
+    ],
+    [
+      "SÍTIO D'ABADIA",
+      0.7737
+    ],
+    [
+      "CAVALCANTE",
+      0.7474
+    ],
+    [
+      "SÃO MIGUEL DO ARAGUAIA",
+      0.7318
+    ],
+    [
+      "FORMOSA",
+      0.7036
+    ],
+    [
+      "MONTE ALEGRE DE GOIÁS",
+      0.6894
     ]
   ],
   "status_geral": "OK",
@@ -93,7 +93,7 @@
     {
       "nome": "Saída do modelo",
       "status": "OK",
-      "detalhe": "média=0.2156 var=0.036762"
+      "detalhe": "média=0.2391 var=0.044129"
     },
     {
       "nome": "Distribuição de risco",
