@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-12-12T18:34-03:00",
-  "idade_h": 1.41,
+  "gerado_em": "2026-12-13T18:02-03:00",
+  "idade_h": 1.67,
   "n_dias": 5,
   "n_municipios_distintos": 244,
   "cobertura_pct": 100.0,
   "n_celulas_total": 14880,
-  "prob_media": 0.1958,
-  "prob_min": 0.0089,
-  "prob_max": 0.8902,
-  "prob_variancia": 0.029937,
+  "prob_media": 0.1866,
+  "prob_min": 0.0092,
+  "prob_max": 0.8795,
+  "prob_variancia": 0.026085,
   "pct_baixo": 69.7,
   "pct_medio": 20.1,
   "pct_alto": 10.2,
@@ -19,43 +19,43 @@
   "top_n": [
     [
       "MINEIROS",
-      0.8824
-    ],
-    [
-      "JUSSARA",
-      0.7805
+      0.8795
     ],
     [
       "CAIAPÔNIA",
-      0.7631
+      0.7495
     ],
     [
-      "DOVERLÂNDIA",
-      0.6989
-    ],
-    [
-      "NIQUELÂNDIA",
-      0.6926
-    ],
-    [
-      "FLORES DE GOIÁS",
-      0.6678
+      "JUSSARA",
+      0.7358
     ],
     [
       "NOVA CRIXÁS",
-      0.6636
+      0.7334
+    ],
+    [
+      "JATAÍ",
+      0.6865
     ],
     [
       "RIO VERDE",
-      0.6615
+      0.6643
     ],
     [
-      "SANTA FÉ DE GOIÁS",
-      0.655
+      "DOVERLÂNDIA",
+      0.6506
     ],
     [
-      "SERRANÓPOLIS",
-      0.6475
+      "ITARUMÃ",
+      0.6447
+    ],
+    [
+      "FLORES DE GOIÁS",
+      0.613
+    ],
+    [
+      "SÃO MIGUEL DO ARAGUAIA",
+      0.6047
     ]
   ],
   "status_geral": "OK",
@@ -63,7 +63,7 @@
     {
       "nome": "Frescor do boletim",
       "status": "OK",
-      "detalhe": "1.4h"
+      "detalhe": "1.7h"
     },
     {
       "nome": "Janela de previsão",
@@ -93,7 +93,7 @@
     {
       "nome": "Saída do modelo",
       "status": "OK",
-      "detalhe": "média=0.1958 var=0.029937"
+      "detalhe": "média=0.1866 var=0.026085"
     },
     {
       "nome": "Distribuição de risco",
