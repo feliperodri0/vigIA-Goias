@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-12-15T22:54-03:00",
-  "idade_h": 0.96,
+  "gerado_em": "2026-12-16T13:44-03:00",
+  "idade_h": 1.11,
   "n_dias": 5,
   "n_municipios_distintos": 244,
   "cobertura_pct": 100.0,
   "n_celulas_total": 14880,
-  "prob_media": 0.1969,
-  "prob_min": 0.0092,
-  "prob_max": 0.8113,
-  "prob_variancia": 0.030031,
+  "prob_media": 0.2583,
+  "prob_min": 0.009,
+  "prob_max": 0.9159,
+  "prob_variancia": 0.044192,
   "pct_baixo": 69.7,
   "pct_medio": 20.1,
   "pct_alto": 10.2,
@@ -18,44 +18,44 @@
   "tudo_zero": false,
   "top_n": [
     [
-      "NOVA CRIXÁS",
-      0.7734
-    ],
-    [
-      "JUSSARA",
-      0.6889
-    ],
-    [
-      "FORMOSA",
-      0.6753
-    ],
-    [
-      "FLORES DE GOIÁS",
-      0.6362
+      "MINEIROS",
+      0.8039
     ],
     [
       "NIQUELÂNDIA",
-      0.6212
+      0.8037
     ],
     [
-      "MONTES CLAROS DE GOIÁS",
-      0.6112
+      "FORMOSA",
+      0.7645
     ],
     [
-      "CAIAPÔNIA",
-      0.5995
+      "MINAÇU",
+      0.7439
     ],
     [
-      "DOVERLÂNDIA",
-      0.596
+      "SÃO MIGUEL DO ARAGUAIA",
+      0.7186
     ],
     [
-      "IACIARA",
-      0.5647
+      "CAVALCANTE",
+      0.6969
     ],
     [
-      "BARRO ALTO",
-      0.5377
+      "MONTE ALEGRE DE GOIÁS",
+      0.6656
+    ],
+    [
+      "PORANGATU",
+      0.6555
+    ],
+    [
+      "NOVA CRIXÁS",
+      0.6507
+    ],
+    [
+      "CRIXÁS",
+      0.6461
     ]
   ],
   "status_geral": "OK",
@@ -63,7 +63,7 @@
     {
       "nome": "Frescor do boletim",
       "status": "OK",
-      "detalhe": "1.0h"
+      "detalhe": "1.1h"
     },
     {
       "nome": "Janela de previsão",
@@ -93,7 +93,7 @@
     {
       "nome": "Saída do modelo",
       "status": "OK",
-      "detalhe": "média=0.1969 var=0.030031"
+      "detalhe": "média=0.2583 var=0.044192"
     },
     {
       "nome": "Distribuição de risco",
