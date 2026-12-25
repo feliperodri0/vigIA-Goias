@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-12-24T10:15-03:00",
-  "idade_h": 1.47,
+  "gerado_em": "2026-12-25T10:06-03:00",
+  "idade_h": 1.51,
   "n_dias": 5,
   "n_municipios_distintos": 244,
   "cobertura_pct": 100.0,
   "n_celulas_total": 14880,
-  "prob_media": 0.3463,
-  "prob_min": 0.0096,
-  "prob_max": 0.9165,
-  "prob_variancia": 0.052496,
+  "prob_media": 0.3684,
+  "prob_min": 0.0093,
+  "prob_max": 0.9352,
+  "prob_variancia": 0.057031,
   "pct_baixo": 69.7,
   "pct_medio": 20.1,
   "pct_alto": 10.2,
@@ -19,43 +19,43 @@
   "top_n": [
     [
       "FLORES DE GOIÁS",
-      0.9148
-    ],
-    [
-      "NOVA CRIXÁS",
-      0.8902
-    ],
-    [
-      "JUSSARA",
-      0.8854
-    ],
-    [
-      "NIQUELÂNDIA",
-      0.8842
-    ],
-    [
-      "CRISTALINA",
-      0.8687
-    ],
-    [
-      "BARRO ALTO",
-      0.8572
-    ],
-    [
-      "IPAMERI",
-      0.8566
-    ],
-    [
-      "ALVORADA DO NORTE",
-      0.8544
-    ],
-    [
-      "SÃO DOMINGOS",
-      0.8298
+      0.9165
     ],
     [
       "FORMOSA",
-      0.8235
+      0.9139
+    ],
+    [
+      "CRISTALINA",
+      0.8843
+    ],
+    [
+      "NOVA CRIXÁS",
+      0.8685
+    ],
+    [
+      "ALVORADA DO NORTE",
+      0.8554
+    ],
+    [
+      "JUSSARA",
+      0.8344
+    ],
+    [
+      "POSSE",
+      0.8301
+    ],
+    [
+      "LUZIÂNIA",
+      0.8231
+    ],
+    [
+      "SÍTIO D'ABADIA",
+      0.8126
+    ],
+    [
+      "SERRANÓPOLIS",
+      0.8087
     ]
   ],
   "status_geral": "OK",
@@ -93,7 +93,7 @@
     {
       "nome": "Saída do modelo",
       "status": "OK",
-      "detalhe": "média=0.3463 var=0.052496"
+      "detalhe": "média=0.3684 var=0.057031"
     },
     {
       "nome": "Distribuição de risco",
