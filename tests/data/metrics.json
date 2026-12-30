@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-12-29T11:34-03:00",
-  "idade_h": 1.11,
+  "gerado_em": "2026-12-30T10:40-03:00",
+  "idade_h": 1.28,
   "n_dias": 5,
   "n_municipios_distintos": 244,
   "cobertura_pct": 100.0,
   "n_celulas_total": 14880,
-  "prob_media": 0.284,
+  "prob_media": 0.2231,
   "prob_min": 0.0071,
-  "prob_max": 0.9276,
-  "prob_variancia": 0.049412,
+  "prob_max": 0.8708,
+  "prob_variancia": 0.036061,
   "pct_baixo": 69.7,
   "pct_medio": 20.1,
   "pct_alto": 10.2,
@@ -19,43 +19,43 @@
   "top_n": [
     [
       "NOVA CRIXÁS",
-      0.9276
-    ],
-    [
-      "SÃO DOMINGOS",
-      0.9037
-    ],
-    [
-      "CAVALCANTE",
-      0.8979
-    ],
-    [
-      "NIQUELÂNDIA",
-      0.8842
+      0.8708
     ],
     [
       "MINEIROS",
-      0.8841
-    ],
-    [
-      "MINAÇU",
-      0.8807
-    ],
-    [
-      "BARRO ALTO",
-      0.8572
-    ],
-    [
-      "SÃO MIGUEL DO ARAGUAIA",
-      0.8543
-    ],
-    [
-      "ALTO PARAÍSO DE GOIÁS",
-      0.8424
+      0.8039
     ],
     [
       "JUSSARA",
-      0.8391
+      0.7536
+    ],
+    [
+      "ITAJÁ",
+      0.7452
+    ],
+    [
+      "NIQUELÂNDIA",
+      0.7369
+    ],
+    [
+      "CAIAPÔNIA",
+      0.7292
+    ],
+    [
+      "ITARUMÃ",
+      0.7264
+    ],
+    [
+      "CAMPINAÇU",
+      0.7163
+    ],
+    [
+      "SÃO MIGUEL DO ARAGUAIA",
+      0.6923
+    ],
+    [
+      "ARUANÃ",
+      0.6672
     ]
   ],
   "status_geral": "OK",
@@ -63,7 +63,7 @@
     {
       "nome": "Frescor do boletim",
       "status": "OK",
-      "detalhe": "1.1h"
+      "detalhe": "1.3h"
     },
     {
       "nome": "Janela de previsão",
@@ -93,7 +93,7 @@
     {
       "nome": "Saída do modelo",
       "status": "OK",
-      "detalhe": "média=0.284 var=0.049412"
+      "detalhe": "média=0.2231 var=0.036061"
     },
     {
       "nome": "Distribuição de risco",
